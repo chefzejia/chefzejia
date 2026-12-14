@@ -1,16 +1,14 @@
-## Hi there 👋
+### Zejia Wu
 
-<!--
-**chefzejia/chefzejia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Real-time 3D/XR & AI Systems Architect in Suzhou.
+8+ years building Unreal C++, Unity, GIS/LBE platforms & human-agent engineering systems.
 
-Here are some ideas to get you started:
+**Live Systems**
+- [**Pith**](https://pith.ac) — Native Apple (macOS/iOS) personal academy built to train humans, not replace them.
+- [**AGU**](https://agu.market) — Deterministic, low-latency A-share swing-trading & market research workbench.
+- [**SorryCode**](https://sorrycode.com) — Production AI API gateway & agent-first bilingual docs ([docs repo](https://github.com/chefzejia/sorrycode-content)).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open Foundations**
+- [**Aperture**](https://github.com/chefzejia/aperture) — White-box engineering constitution & orthogonal skills for multi-agent work.
+- [**Seal**](https://github.com/chefzejia/seal) — Controlled Office document verification engine (*AI judges, code verifies, humans sign off*).
+- [**Open Visual Grammar**](https://github.com/chefzejia/open-visual-grammar) — Executable visual pattern packs for image generation.
